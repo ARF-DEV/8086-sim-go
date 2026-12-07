@@ -1,6 +1,10 @@
 # 8086 Decoder
 
 > **Note:** This README is AI-generated. The code itself was not written by AI.
+>
+> The code originally lives in my [perf-aware-programming](https://github.com/ARF-DEV/perf-aware-programming/tree/main/part1/0005-8086-decoder)
+> repo, as part of the *Performance-Aware Programming* course exercises. It was
+> copied into its own repo here so the 8086 decoder is easier to find and view.
 
 A small Go program that decodes 8086 machine code. It can disassemble a raw
 binary into assembly, or execute it in a simple simulator and report the
